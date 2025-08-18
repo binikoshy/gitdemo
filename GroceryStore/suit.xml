@@ -1,0 +1,17 @@
+<suite name="GroceryApplication" parallel="tests" thread-count="2">
+		<listeners>
+		<listener class-name="listeners.ExtentReport"></listener>
+		<!-- <listener class-name="listeners.RetryListener"></listener>-->
+	</listeners>
+		<test name="ChromeTest">
+			<parameter name="browser" value="chrome"></parameter>
+			<groups>
+			<run>
+				<include name="smoke"></include>
+			</run>
+		</groups>
+			<classes>
+				<class name="TestCases.LoginWithPgeFctory"></class>
+			</classes>
+		</test>
+			</suite>
